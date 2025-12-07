@@ -1,0 +1,36 @@
+{
+  "name": "app-fin-backend",
+  "version": "1.0.0",
+  "description": "Backend completo para aplicativo de controle financeiro pessoal com suporte a parcelamento e orçamento futuro",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "finance",
+    "nodejs",
+    "api",
+    "controle-financeiro",
+    "parcelamento",
+    "orçamento"
+  ],
+  "author": "Heitor",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/heitorleo27/app-fin-backend.git"
+  },
+  "bugs": {
+    "url": "https://github.com/heitorleo27/app-fin-backend/issues"
+  },
+  "homepage": "https://github.com/heitorleo27/app-fin-backend#readme"
+}
